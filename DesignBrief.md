@@ -4,7 +4,7 @@ Cato is an assitive communication technology (ACT) designed to bring people more
 
 Cato is many things: a mouse, a clicker, a tap-detector, a gesture-interpreter, and a television remote. It can move a mouse pointer, click/double click, click and drag, scroll, scroll left and right, scroll a phone, open/close apps, and manage keypresses for controlling a television via bluetooth. (Arrow Keys, enter, escape, volume and function keys).
 
-What we are most proud of, however, is Cato's endless customizability. Users of Cato can record their own gestural data through our webApp, and have their Cato programmed with a TinyML solution unique to them. If you'd like gestures to be performed via the side of a pair of glasses, we can do that. if you instead prefer to have it on your foot or elbow, we can do that, too!
+What we are most proud of, however, is Cato's endless customizability. Users of Cato can record their own gestural data through our webApp, and have their Cato programmed with a TinyML solution unique to them. If you'd like gestures to be performed via the side of a pair of glasses, we can do that. If you instead prefer to have it on your foot or elbow, we can do that, too!
 
 Once a user trains their custom model, they can map those gestures to any keypresses they like, or to an internal mode shift in Cato, to enable multiple "pages" of gesture-keypress mappings for their various needs.
 
@@ -14,19 +14,22 @@ Our prototype is mounted on the left side of a pair of glasses, and detects rota
     Shake Yes / Shake No
     Tilt Right / Tilt Left
 
+    Coming soon, our prototype will include
+    Circle clockwise / counterclockwise
+
 Currently, our design has 3 use options, with more to be designed and improvments coming throughout our upcoming beta trials.
 
 ## Mode 1: Gesture Mouse
 
 In this mode, the Cato acts as a pointer; it is, in fact, a gyroscope-based computer mouse. The user can direct the cursor via either absolute positioning, or by a dynamic acceleration scheme designed to enable fine cursor placement with coarse but slow movement.
 
-Once the usor positions the cursor and idles, Cato draws a small plus on the screen, during which time the user can input a gesture, which is then dispatched as the command of their choosing, whether it is a click, double click, scroll, or any other keypress they have programmed. 
+Once the user positions the cursor and idles, Cato draws a small plus on the screen, during which time the user can input a gesture, which is then dispatched as the command of their choosing, whether it is a click, double click, scroll, or any other keypress they have programmed. 
 
 ## Mode 2: Pointer / Clicker
 
-We realized that it might be useful to enable a two Cato use scheme. In this mode, one Cato is a forever-pointer, like moving your mouse, and the other is a programmable clicker, which can both detect gestures and detect taps.
+We realized that it might be useful to enable a two-Cato use scheme. In this mode, one Cato is a forever-pointer, like moving your mouse, and the other is a programmable clicker, which can both detect gestures and detect taps.
 
-One excellent use case is for our users who prefer a fully hands free experience, but would prefer minimal gesture usage. In this case, cato acts just like a regular mouse, but with a bluetooth connectable assistive switch with tunable tap-sensitivity that can be mounted anywhere via simple velcro strap. 
+One excellent use case is for our users who prefer a fully hands free experience, but would prefer minimal gesture usage. In this case, Cato acts just like a regular mouse, but with a bluetooth connectable assistive switch with tunable tap-sensitivity that can be mounted anywhere via simple velcro strap. 
 
 ## Mode 3: Gestural Remote
 
