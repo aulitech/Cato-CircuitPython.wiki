@@ -10,28 +10,37 @@ Once a user trains their custom model, they can map those gestures to any keypre
 
 Our prototype is mounted on the left side of a pair of glasses, and detects rotation of the head. The prototype is trained on the following gestures:
 
-    Look Up / Down / Left / Right
-    Shake Yes / Shake No
-    Tilt Right / Tilt Left
-
-    Coming soon, our prototype will include
-    Circle clockwise / counterclockwise
+    Nod:    Up / Down / Left / Right
+    Shake:  Yes / No
+    Tilt:   Right / Left
+    Circle: Clockwise / Counterclockwise
 
 Currently, our design has 3 use options, with more to be designed and improvments coming throughout our upcoming beta trials.
 
-## Mode 1: Gesture Mouse
+## Mode 0: Gesture Mouse
 
 In this mode, the Cato acts as a pointer; it is, in fact, a gyroscope-based computer mouse. The user can direct the cursor via either absolute positioning, or by a dynamic acceleration scheme designed to enable fine cursor placement with coarse but slow movement.
 
 Once the user positions the cursor and idles, Cato draws a small plus on the screen, during which time the user can input a gesture, which is then dispatched as the command of their choosing, whether it is a click, double click, scroll, or any other keypress they have programmed. 
 
-## Mode 2: Pointer / Clicker
+### Default Gestures:
 
-We realized that it might be useful to enable a two-Cato use scheme. In this mode, one Cato is a forever-pointer, like moving your mouse, and the other is a programmable clicker, which can both detect gestures and detect taps.
+| Gesture           | Cato Command      | Function Handle (config.json)     |
+| -----------       | -----------       | -----------                       |
+| Unrecognized      | None              | noop                              |
+| Up                | Right Click       | right_click                       |
+| Down              | Left Click        | left_click                        |
+| Right             | Scroll            | _scroll                           |
+| Left              | Idle              | _wait_for_motion                  |
+| Tilt R            | Scroll LR         | _scroll_lr                        |
+| Tilt L            | Calibrate         | quick_calibrate                   |
+| Yes               | Double Click      | double_click                      |
+| No                | Center Cursor     | center_mouse_cursor               |
+| Circle CW         | Sleep             | quick_sleep                       |
+| Circle CCW        | Sleep             | quick_sleep                       |
 
-One excellent use case is for our users who prefer a fully hands free experience, but would prefer minimal gesture usage. In this case, Cato acts just like a regular mouse, but with a bluetooth connectable assistive switch with tunable tap-sensitivity that can be mounted anywhere via simple velcro strap. 
 
-## Mode 3: Gestural Remote
+## Mode 1: Gestural Remote
 
 We realize that not every use case needs a pointer, so we designed a remote for navigating your smart TV. In this mode, your gestures are mapped to repeated and accelerating left/right up/down movements that you can cancel by gentle shake - so that you can scroll through your favorite television apps.
 
@@ -40,9 +49,17 @@ Additionally, your gestures can be assigned to select your current cursor locati
 Other functionalities such as volume and function keys for opening apps directly (such as a Hulu or Disney+ button on your remote) can be bound as well.
 
 
+## Mode (2 / 3): (Pointer / Clicker)
+
+We realized that it might be useful to enable a two-Cato use scheme. In this mode, one Cato is a forever-pointer, like moving your mouse, and the other is a programmable clicker, which can both detect gestures and detect taps.
+
+One excellent use case is for our users who prefer a fully hands free experience, but would prefer minimal gesture usage. In this case, Cato acts just like a regular mouse, but with a bluetooth connectable assistive switch with tunable tap-sensitivity that can be mounted anywhere via simple velcro strap. 
+
+
+
 # Goals and  Objectives
 
-As we state in our company motto, our goal is "Zero Impediments to Living." We want all people to have convenient and customizable control over their devices.
+Our company motto is "Zero Impediments to Living." We want all people to have convenient and customizable control over their devices and environments.
 
 
 
