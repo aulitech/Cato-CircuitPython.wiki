@@ -1,6 +1,8 @@
-# Writeup of procedural questions
+# Developer Tools. Description of Protocols.
 
-## Cato File structure
+In this file, I use "//" as comment, to indicate my annotations to what may be visible verbatim
+
+## File structure
 
 ```
     / (Root)      
@@ -39,35 +41,17 @@
         boot_out.txt
             Automatic output from CircuitPy setup
 
-        "Gestures.Cato" (Or other name for file-based communications)
-            File we discussed writing in Palm springs to communicate 
+        "Gestures.Cato" / "CG.TXT" (Or other name for file-based communications)
+            File we discussed writing in Palm springs to communicate single gesture collection
 
         /lib (libraries)
             Ignore these. They are needed to run. Contains libraries for cato operation
 
 ```
 
-## File Communication Procedure
-
-|Step Number|  App Behavior     | CG.TXT        | LOG.TXT       | Cato Behavior (starts comp writable)  | 
-|---------- |----------         |-------------  |-----------    | ------------                          | 
-|   1       |  Write CG.TXT     |   N/A         | Old Data      |                                       | 
-|   2       |---------------    |---------------|---------------| ------- Reboot SELF-WRITABLE -------  | 
-|   3       |                   |   empty file  | Old Data      | Collect Gesture                       | 
-|   4       |                   |   empty file  | NEW Data      | Write LOG.TXT                         | 
-|   5       |                   |   N/A         | NEW Data      | DELETE CG.TXT                         | 
-|   6       |---------------    |---------------|---------------| ------- Reboot COMP-WRITABLE -------- | 
-|   7       | Check for CG      |   N/A         | NEW Data      |                                       | 
-|   8       | Read LOG.TXT      |   N/A         | New gets Old  |                                       |
-|   9       | Send to Firebase  |   N/A         | Old Data      |                                       |
-|   10      | Return to step 1  |   N/A         | Old Data      |                                       |
-
-
-This is my understanding of the file procedure for one gesture
-
-## Gesture Collection Procedure
-
 ## Bluetooth Anatomy (05 July)
+
+### LightBlue explanations
 
 - Advertisement Data
     - Connection Status
@@ -100,13 +84,13 @@ This is my understanding of the file procedure for one gesture
         - 51ad213f-(...) // "Config UUID" (set mode, reboot etc)
         - daba249c-(...) // "Debug UUID" (debug messages printed here)
 
-### List of available commands
+### UUID Various Available Services
 
 - 528f ("Collect Gestures UUID")
-    - Y, y
-    - N, n
-    - Q, q
-    - S, s
+    - Y, y // "Yes"
+    - N, n // "No"
+    - Q, q // "Quit"
+    - S, s // "Skip"
 
 - 51ad ("Config UUID")
     - SEND
@@ -123,8 +107,38 @@ This is my understanding of the file procedure for one gesture
     - read-only
     - prints debug messages from python
 
-### LightBlue
+
+## File Communication Procedure
+
+|Step Number|  App Behavior     | CG.TXT        | LOG.TXT       | Cato Behavior (starts comp writable)  | 
+|---------- |----------         |-------------  |-----------    | ------------                          | 
+|   1       |  Write CG.TXT     |   N/A         | Old Data      |                                       | 
+|   2       |---------------    |---------------|---------------| ------- Reboot SELF-WRITABLE -------  | 
+|   3       |                   |   empty file  | Old Data      | Collect Gesture                       | 
+|   4       |                   |   empty file  | NEW Data      | Write LOG.TXT                         | 
+|   5       |                   |   empty file  | NEW Data      | DELETE CG.TXT                         | 
+|   6       |---------------    |---------------|---------------| ------- Reboot COMP-WRITABLE -------- | 
+|   7       | Check for CG.TXT  |   N/A         | NEW Data      |                                       | 
+|   8       | Read LOG.TXT      |   N/A         | New -> Old    |                                       |
+|   9       | Send to Firebase  |   N/A         | Old Data      |                                       |
+|   10      | Return to step 1  |   N/A         | Old Data      |                                       |
+
+
+This is the file read/write procedure as discussed in Palm Springs. CG.TXT could contain the ID of the user's selected gesture-to-record
+
+
+
+
+## LightBlue Gesture Collection
 
 - Open LightBlue
 - Connect LightBlue to Cato (view advertising device list, find "Cato")
-- 
+- Select 51ad ("Config UUID")
+    - "Subscribe to service"
+    - Change parsing from "HEX" to "UTF-8"(string)
+- Write "CG"
+- Return to servies list
+- Select 528f
+    - "Subscribe"
+    - "Hex" -> UTF-8
+    - Write Y/y to advance, N/n to cancel, S/s to skip current collection, Q/q to abort collection
