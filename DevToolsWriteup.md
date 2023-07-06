@@ -133,12 +133,8 @@ This is the file read/write procedure as discussed in Palm Springs. CG.TXT could
 
 - Open LightBlue
 - Connect LightBlue to Cato (view advertising device list, find "Cato")
-- Select 51ad ("Config UUID")
-    - "Subscribe to service"
-    - Change parsing from "HEX" to "UTF-8"(string)
-- Write "CG"
-- Return to servies list
-- Select 528f
+- Select 528f ("Collect Gestures UUID")
     - "Subscribe"
-    - "Hex" -> UTF-8
+    - Change "Hex" to "UTF-8"
+    - To begin, write "CG"
     - Write Y/y to advance, N/n to cancel, S/s to skip current collection, Q/q to abort collection
