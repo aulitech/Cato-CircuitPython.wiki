@@ -49,22 +49,22 @@ def button_action(self, actor:int, action: str, *buttons:hex)
 ```
 
 Actor:  
-    &nbsp; &nbsp; 0 -> Mouse  
-    &nbsp; &nbsp; 1 -> Keyboard  
+    &nbsp;&nbsp;&nbsp;&nbsp; &nbsp;&nbsp;&nbsp;&nbsp; 0 -> Mouse  
+    &nbsp;&nbsp;&nbsp;&nbsp; &nbsp;&nbsp;&nbsp;&nbsp; 1 -> Keyboard  
 Action:    
-    &nbsp; &nbsp; "tap"  
-    &nbsp; &nbsp; "double_tap"  
-    &nbsp; &nbsp; "press"  
-    &nbsp; &nbsp; "release"  
-    &nbsp; &nbsp; "toggle"  
+    &nbsp;&nbsp;&nbsp;&nbsp; &nbsp;&nbsp;&nbsp;&nbsp; "tap"  
+    &nbsp;&nbsp;&nbsp;&nbsp; &nbsp;&nbsp;&nbsp;&nbsp; "double_tap"  
+    &nbsp;&nbsp;&nbsp;&nbsp; &nbsp;&nbsp;&nbsp;&nbsp; "press"  
+    &nbsp;&nbsp;&nbsp;&nbsp; &nbsp;&nbsp;&nbsp;&nbsp; "release"  
+    &nbsp;&nbsp;&nbsp;&nbsp; &nbsp;&nbsp;&nbsp;&nbsp; "toggle"  
 Buttons:  
-    &nbsp; &nbsp; Mouse (Actor 0):  
-        &nbsp; &nbsp; &nbsp; 1 -> "Left Click"  
-        &nbsp; &nbsp; &nbsp; 2 -> "Right Click"  
-        &nbsp; &nbsp; &nbsp; 3 -> "Scroll"  
-        &nbsp; &nbsp; &nbsp; 4+ -> "Mouse Dependent Additional Buttons"  
-    &nbsp; &nbsp; Keyboard (Actor 1):  
-        &nbsp; &nbsp; &nbsp;  https://docs.circuitpython.org/projects/hid/en/latest/_modules/adafruit_hid/keycode.html
+    &nbsp;&nbsp;&nbsp;&nbsp; &nbsp;&nbsp;&nbsp;&nbsp; Mouse (Actor 0):  
+        &nbsp;&nbsp;&nbsp;&nbsp; &nbsp;&nbsp;&nbsp;&nbsp; &nbsp;&nbsp;&nbsp;&nbsp; 1 -> "Left Click"  
+        &nbsp;&nbsp;&nbsp;&nbsp; &nbsp;&nbsp;&nbsp;&nbsp; &nbsp;&nbsp;&nbsp;&nbsp; 2 -> "Right Click"  
+        &nbsp;&nbsp;&nbsp;&nbsp; &nbsp;&nbsp;&nbsp;&nbsp; &nbsp;&nbsp;&nbsp;&nbsp; 3 -> "Scroll"  
+        &nbsp;&nbsp;&nbsp;&nbsp; &nbsp;&nbsp;&nbsp;&nbsp; &nbsp;&nbsp;&nbsp;&nbsp; 4+ -> "Mouse Dependent Additional Buttons"  
+    &nbsp;&nbsp;&nbsp;&nbsp; &nbsp;&nbsp;&nbsp;&nbsp; Keyboard (Actor 1):  
+        &nbsp;&nbsp;&nbsp;&nbsp; &nbsp;&nbsp;&nbsp;&nbsp; &nbsp;&nbsp;&nbsp;&nbsp;  https://docs.circuitpython.org/projects/hid/en/latest/_modules/adafruit_hid/keycode.html
 
 ## Internal gesture decoding - how we convert a gesture into an action
 
@@ -118,29 +118,26 @@ Buttons:
 [ ["button_action", ACTOR, "tap", BUTTON] ]
 
 ACTOR = 0 or 1  
-&nbsp; 0 means mouse  
-&nbsp; 1 means keyboard  
+&nbsp;&nbsp;&nbsp;&nbsp; 0 means mouse  
+&nbsp;&nbsp;&nbsp;&nbsp; 1 means keyboard  
 
 BUTTON = Mode-dependent  
-&nbsp;          Mouse:  
-&nbsp;&nbsp;      Left Click = 1  
-&nbsp;&nbsp;      Right Click = 2  
+&nbsp;&nbsp;&nbsp;&nbsp;          Mouse:  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;      Left Click = 1  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;      Right Click = 2  
 
-&nbsp;          Keyboard:  
-&nbsp;&nbsp;        Keycodes found at https://docs.circuitpython.org/projects/hid/en/latest/_modules/adafruit_hid/keycode.html  
-&nbsp;&nbsp;        e.g. "RIGHT_ARROW" is 0x4F, to select RIGHT_ARROW, use int(0x4F) = 79  
-&nbsp;&nbsp;        resulting in binding entry: ["button_action", 1, "toggle", 82]   
-
+&nbsp;&nbsp;&nbsp;&nbsp;          Keyboard:  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;        Keycodes found at https://docs.circuitpython.org/projects/hid/en/latest/_modules/adafruit_hid/keycode.html  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;        e.g. "RIGHT_ARROW" is 0x4F, to select RIGHT_ARROW, use int(0x4F) = 79  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;        resulting in binding entry: ["button_action", 1, "toggle", 79]   
 
 ### Misc Actions
-
-["quick_sleep"]  
-["_move_mouse"]    
-["center_mouse_cursor"]    
-["noop"]  
-["quick_calibrate"]  
-["quick_sleep"]    
-["_scroll"]    
-["_scroll_lr"]    
-["all_release"]  
-["_wait_for_motion"]  
+| Verbatim Command          | Effect                                        |
+| ----------                | -----                                         |
+| ["noop"]                  | None: No Operation                            |
+| ["quick_sleep"]           | Put Cato into Sleep Mode                      |
+| ["center_mouse_cursor"]   | Center Cursor based on current screen size    |
+| ["quick_calibrate"]       | Run Calibration Routine                       |
+| ["_scroll"]               | Enter Scroll State                            |
+| ["_scroll_lr"]            | Enter (horizontal) Scroll State (holds shift) |
+| ["all_release"]           | Release all pressed MOUSE Keys                |
