@@ -111,3 +111,36 @@ Buttons:
 |  9              | bindings[9]             |
 |  10             | bindings[10]            |
 
+## Values bindings can take in Config.Json
+
+### Button Actions
+
+[ ["button_action", ACTOR, "tap", BUTTON] ]
+
+ACTOR = 0 or 1  
+&nbsp; 0 means mouse  
+&nbsp; 1 means keyboard  
+
+BUTTON = Mode-dependent  
+&nbsp;          Mouse:  
+&nbsp;&nbsp;      Left Click = 1  
+&nbsp;&nbsp;      Right Click = 2  
+
+&nbsp;          Keyboard:  
+&nbsp;&nbsp;        Keycodes found at https://docs.circuitpython.org/projects/hid/en/latest/_modules/adafruit_hid/keycode.html  
+&nbsp;&nbsp;        e.g. "RIGHT_ARROW" is 0x4F, to select RIGHT_ARROW, use int(0x4F) = 79  
+&nbsp;&nbsp;        resulting in binding entry: ["button_action", 1, "toggle", 82]   
+
+
+### Misc Actions
+
+["quick_sleep"]  
+["_move_mouse"]    
+["center_mouse_cursor"]    
+["noop"]  
+["quick_calibrate"]  
+["quick_sleep"]    
+["_scroll"]    
+["_scroll_lr"]    
+["all_release"]  
+["_wait_for_motion"]  
