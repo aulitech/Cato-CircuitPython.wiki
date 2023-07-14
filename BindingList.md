@@ -129,7 +129,7 @@ BUTTON = Mode-dependent
 &nbsp;&nbsp;&nbsp;&nbsp;          Keyboard:  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;        Keycodes found at https://docs.circuitpython.org/projects/hid/en/latest/_modules/adafruit_hid/keycode.html  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;        e.g. "RIGHT_ARROW" is 0x4F, to select RIGHT_ARROW, use int(0x4F) = 79  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;        resulting in binding entry: ["button_action", 1, "toggle", 79]   
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;        resulting in binding entry: [["button_action", 1, "toggle", 79]]   
 
 ### Misc Actions
 | Verbatim Command          | Effect                                        |
