@@ -2,25 +2,38 @@
 
 ## User friendly Gesture names (default set):
 
-Nod Up  
-Nod Down  
-Nod Right  
-Nod Left  
-Tilt Right  
-Tilt Left  
+    Nod Up  
+    Nod Down  
+    Nod Right  
+    Nod Left  
+    Tilt Right  
+    Tilt Left  
 
 ## User friendly Action names
 
-Left Click  
-Right Click  
-Double Click  
-Left Drag  
-Scroll  
-Scroll_LeftRight  
-Press <Some Key>  
-Sleep  
+    Left Click  
+    Right Click  
+    Double Click  
+    Left Drag  
+    Scroll  
+    Scroll_LeftRight  
+    Press <Some Key>  
+    Sleep  
 
 ## Actual Action Encoding Names - function handles
+
+|Binding Name                   | Format in Config     | Usage Details |
+|---                            |------                | ------------- |
+|noop                           | [["noop"]]                     |               |
+|quick_sleep                    |                      |               |
+|pointer_sleep                  |                      |               |
+|quick_calibrate                |                      |               |
+|dwell_click                    |                      |               |
+|scroll                         |                      |               |
+|scroll_lr                      |                      |               |
+|button_action                  |                      |               |
+|all_release                    |                      |               |
+
 
 ```
 def button_action(self, actor:int, action: str, *buttons:hex)  
@@ -107,14 +120,14 @@ ACTOR = 0 or 1
 &nbsp;&nbsp;&nbsp;&nbsp; 0 means mouse  
 &nbsp;&nbsp;&nbsp;&nbsp; 1 means keyboard  
 
-ACTION
-&nbsp;&nbsp;&nbsp;&nbsp; "tap"
-&nbsp;&nbsp;&nbsp;&nbsp; "double_tap"
-&nbsp;&nbsp;&nbsp;&nbsp; "press" 
-&nbsp;&nbsp;&nbsp;&nbsp; "release"
-&nbsp;&nbsp;&nbsp;&nbsp; "toggle"
-&nbsp;&nbsp;&nbsp;&nbsp; "hold_until_idle"
-&nbsp;&nbsp;&nbsp;&nbsp; "hold_until_sig_motion"
+ACTION  
+&nbsp;&nbsp;&nbsp;&nbsp; "tap"  
+&nbsp;&nbsp;&nbsp;&nbsp; "double_tap"  
+&nbsp;&nbsp;&nbsp;&nbsp; "press"   
+&nbsp;&nbsp;&nbsp;&nbsp; "release"  
+&nbsp;&nbsp;&nbsp;&nbsp; "toggle"  
+&nbsp;&nbsp;&nbsp;&nbsp; "hold_until_idle"  
+&nbsp;&nbsp;&nbsp;&nbsp; "hold_until_sig_motion"  
 
 BUTTON = Mode-dependent  
 &nbsp;&nbsp;&nbsp;&nbsp;          Mouse:  
@@ -136,7 +149,7 @@ BUTTON = Mode-dependent
 | ["quick_calibrate"]                               | Run Calibration Routine                       |
 | ["_scroll"]                                       | Enter Scroll State                            |
 | ["_scroll_lr"]                                    | Enter (horizontal) Scroll State (holds shift) |
-| [["dwell_click", BUTTON, TILT_THRESH]]            | Routine: move cursor, tap \<BUTTON\> on dwell; Tilt to cancel |
+| [ ["dwell_click", BUTTON, TILT_THRESH] ]            | Routine: move cursor, tap \<BUTTON\> on dwell; Tilt to cancel |
 | ["pointer_sleep"]                                 | Routine: Pointer holds still & gestures actions disabled, reawaken with same gesture as sleep   |
 
 
