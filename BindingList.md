@@ -56,4 +56,4 @@ replace "ACTION" with one of:
         Right Click = 2  
 
     Keyboard: However, If Actor is 1, then these are the bindings 
-        Keycodes found at [https://docs.circuitpython.org/projects/hid/en/latest/api.html#adafruit_hid.keycode.Keycode]
+        Keycodes found at https://docs.circuitpython.org/projects/hid/en/latest/api.html#adafruit_hid.keycode.Keycode
