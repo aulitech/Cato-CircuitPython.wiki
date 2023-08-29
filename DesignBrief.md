@@ -1,3 +1,6 @@
+*** Note: Deprecated ***
+
+
 # Project Overview
 
 Cato is an assitive communication technology (ACT) designed to bring people more ease-of-use, autonomy, and customizability in how they control their electronic devices.
