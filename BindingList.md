@@ -1,15 +1,4 @@
-# Binding List
-
-## Gesture names (default set):
-| Gesture       | Int Value
-| -             | -         
-| None          | 0         
-| Nod Up        | 1           
-| Nod Down      | 2           
-| Nod Right     | 3           
-| Nod Left      | 4           
-| Tilt Right    | 5           
-| Tilt Left     | 6         
+# Binding List       
 
 ## Available Bindings
 
@@ -58,3 +47,66 @@ replace "ACTION" with one of:
     Keyboard: However, If Actor is 1, then the bindings are best described by a dedicated list located at an external site
 
 [External site for Keycode](https://docs.circuitpython.org/projects/hid/en/latest/api.html#adafruit_hid.keycode.Keycode)
+
+## With Gestures (Gesture_Mouse and TV_Remote)
+
+Bindings with gestures is order-based.
+
+Use these gestures to select the corresponding binding entry from your list.
+
+| Gesture       | Int Value | Example Bindings  | Config Binding Entry
+| -             | -         | -                 | -
+| None          | 0         | None              | ["noop"]
+| Nod Up        | 1         | Double Click      | ["button_action",0,"double_tap",1]
+| Nod Down      | 2         | Left Click        | ["button_action",0,"tap",1]
+| Nod Right     | 3         | Scroll            | ["_scroll"]
+| Nod Left      | 4         | Click and Drag    | ["button_action",0,"hold_until_idle",1]
+| Tilt Right    | 5         | Right Click       | ["button_action",0,"tap",2]
+| Tilt Left     | 6         | Pointer Sleep     | ["pointer_sleep"]
+
+And to give a complete binding example for gestures:
+
+Sample from a real config.json:
+
+    "value" : {
+            "gesture_mouse" : {
+                "label" : "Gesture Mouse",
+                "description" : "Operation loop: Mouse movement -> Idle -> Gesture -> Action",
+                "access" : "rw",
+                "value" : [
+                    [   ["noop"]                            ],
+                    [   ["button_action",0,"double_tap",1]  ],
+                    [   ["button_action",0,"tap",1]         ],
+                    [   ["button_action",0,"tap",2]         ],
+                    [   ["button_action",0,"toggle",1]      ],
+                    [   ["dwell_click", 1, 80]              ],
+                    [   ["pointer_sleep"]                   ]
+                ]
+            }
+    }
+## With Taps (Clicker mode)
+
+Clicker mode is slightly different. We have set up a method where you can chain together an arbitrary number of taps and bind them how you like
+
+| Number of Taps    | Int Value | Example Bindings  | Config Binding Entry
+| -                 | -         | -                 | -
+| None              | 0         | None              | ["noop"]
+| Single            | 1         | Left Click        | ["button_action",0,"tap",1]
+| Double            | 2         | Double Click      | ["button_action",0,"double_tap",1]
+| Triple            | 3         | Right Click       | ["button_action",0,"tap",2]
+| More?             | 4+        | ----              | ----
+
+And a real example:
+
+    "clicker" : {
+                    "label" : "Clicker",
+                    "description" : "Operation Loop: Click -> multiple click timeout -> Action",
+                    "access" : "rw",
+                    "note" : "available tap combos depend on number of bindings",
+                    "value" : [
+                        [   ["noop"]                            ],
+                        [   ["button_action",0,"tap",1]         ],
+                        [   ["button_action",0,"double_tap", 1] ],
+                        [   ["button_action",0,"tap",2]         ]
+                    ]
+                }
