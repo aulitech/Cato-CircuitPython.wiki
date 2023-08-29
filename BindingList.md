@@ -96,7 +96,7 @@ Clicker mode is slightly different. We have set up a method where you can chain 
 | Triple            | 3         | Right Click       | ["button_action",0,"tap",2]
 | More?             | 4+        | ----              | ----
 
-And a real example:
+And a functioning example from config.json:
 
     "clicker" : {
                     "label" : "Clicker",
