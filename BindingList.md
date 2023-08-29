@@ -33,10 +33,10 @@ To interpret that, "button_action" is the command to be bound, and the following
 
 ### ACTOR: Define Keyboard vs Mouse vs (COMING SOON, gamepad etc.)
 
-replace "ACTOR" with one of:
+replace "ACTOR" with one of:  
 
-&nbsp;&nbsp;&nbsp;&nbsp; 0 --> mouse  
-&nbsp;&nbsp;&nbsp;&nbsp; 1 --> keyboard  
+    0 --> mouse  
+    1 --> keyboard  
 
 ### ACTION: defines executed procedure on specified button
 
@@ -56,4 +56,4 @@ replace "ACTION" with one of:
         Right Click = 2  
 
     Keyboard: However, If Actor is 1, then these are the bindings 
-        Keycodes found at https://docs.circuitpython.org/projects/hid/en/latest/api.html#adafruit_hid.keycode.Keycode
+        Keycodes found at [[https://docs.circuitpython.org/projects/hid/en/latest/api.html#adafruit_hid.keycode.Keycode]]
