@@ -8,14 +8,8 @@ Nod Right
 Nod Left  
 Tilt Right  
 Tilt Left  
-Shake Yes  
-Shake No
-Circle CW  
-Circle CCW
 
 ## User friendly Action names
-
-NOTE: Future build path is to have action routines - several actions in a row
 
 Left Click  
 Right Click  
@@ -77,10 +71,6 @@ Buttons:
 |  Nod Left             |  4                 |
 |  Tilt Right           |  5                 |
 |  Tilt Left            |  6                 |
-|  Shake Yes            |  7                 |
-|  Shake No             |  8                 |
-|  Circle CW            |  9                 |
-|  Circle CCW           |  10                |
 
 ## Config.json "bindings" - Relevant binding set is current operation mode
 ```
@@ -106,10 +96,6 @@ Buttons:
 |  4              | bindings[4]             |
 |  5              | bindings[5]             |
 |  6              | bindings[6]             |
-|  7              | bindings[7]             |
-|  8              | bindings[8]             |
-|  9              | bindings[9]             |
-|  10             | bindings[10]            |
 
 ## Values bindings can take in Config.Json
 
@@ -120,6 +106,15 @@ Buttons:
 ACTOR = 0 or 1  
 &nbsp;&nbsp;&nbsp;&nbsp; 0 means mouse  
 &nbsp;&nbsp;&nbsp;&nbsp; 1 means keyboard  
+
+ACTION
+&nbsp;&nbsp;&nbsp;&nbsp; "tap"
+&nbsp;&nbsp;&nbsp;&nbsp; "double_tap"
+&nbsp;&nbsp;&nbsp;&nbsp; "press" 
+&nbsp;&nbsp;&nbsp;&nbsp; "release"
+&nbsp;&nbsp;&nbsp;&nbsp; "toggle"
+&nbsp;&nbsp;&nbsp;&nbsp; "hold_until_idle"
+&nbsp;&nbsp;&nbsp;&nbsp; "hold_until_sig_motion"
 
 BUTTON = Mode-dependent  
 &nbsp;&nbsp;&nbsp;&nbsp;          Mouse:  
@@ -132,12 +127,16 @@ BUTTON = Mode-dependent
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;        resulting in binding entry: [ ["button_action", 1, "toggle", 79] ]   
 
 ### Misc Actions
-| Verbatim Command          | Effect                                        |
-| ----------                | -----                                         |
-| ["noop"]                  | None: No Operation                            |
-| ["quick_sleep"]           | Put Cato into Sleep Mode                      |
-| ["center_mouse_cursor"]   | Center Cursor based on current screen size    |
-| ["quick_calibrate"]       | Run Calibration Routine                       |
-| ["_scroll"]               | Enter Scroll State                            |
-| ["_scroll_lr"]            | Enter (horizontal) Scroll State (holds shift) |
-| ["all_release"]           | Release all pressed MOUSE Keys                |
+
+| Verbatim Command                                  | Effect                                        |
+| ----------                                        | -----                                         |
+| ["noop"]                                          | None: No Operation                            |
+| ["quick_sleep"]                                   | Put Cato into Sleep Mode                      |
+| ["center_mouse_cursor"]                           | Center Cursor based on current screen size    |
+| ["quick_calibrate"]                               | Run Calibration Routine                       |
+| ["_scroll"]                                       | Enter Scroll State                            |
+| ["_scroll_lr"]                                    | Enter (horizontal) Scroll State (holds shift) |
+| [["dwell_click", BUTTON, TILT_THRESH]]            | Routine: move cursor, tap \<BUTTON\> on dwell; Tilt to cancel |
+| ["pointer_sleep"]                                 | Routine: Pointer holds still & gestures actions disabled, reawaken with same gesture as sleep   |
+
+

@@ -1,8 +1,8 @@
 # Configuring Cato
 
-## Web App Guide
+## Web App
 
-Under Contstruction
+Coming Soon!
 
 ## Manual Configuration
 
@@ -12,149 +12,130 @@ To configure cato manually (interim / dev solution)
 
 2. Open file "Config.json"
 
-Config.json: 
+### Structure of config.json
+```
+{
+    "top level name" : {
+        "label"         : "An elegant name for the top_level_name",
+        "description" : "A description of the top_level_name",
+        "note" : "Notes on the usage or quirks of the setting",
+        "access" : " 'r', 'w', or 'rw' -- indicates readability and writability of a setting",
+        "value" : "the value for top_level_name, can be another top level structure, recursively"
+    }   
+}
 
-    {
-        "mouse" : {
-            "idle_thresh"   : 6.0,
-            "min_run_cycles": 30,
-            "idle_duration" : 25,
-            "scale"         : 1.2,
-            "slow_thresh"   : 20.0,
-            "fast_thresh"   : 100.0,
-            "slow_scale"    : 0.3,
-            "fast_scale"    : 2.5
-        },
+```
 
-        "screen_size" : [1920, 1080],
 
-        "battery" : {
-            "low" : 22100,
-            "high": 30950
-        },
+# Config Settings
 
-        "operation_mode" : 0,
+## Name
 
-        "st_matrix" : [
-            [
-                [   "noop",                        "noop",                 "noop"          ],
-                [   "right_click",                 "to_idle",              "to_idle"       ], 
-                [   "left_click",                  "left_click",           "press_enter"   ], 
-                [   "_scroll",                     "noop",                 "noop"          ], 
-                [   "_wait_for_motion",            "noop",                 "noop"          ], 
-                [   "_scroll_lr",                  "noop",                 "noop"          ], 
-                [   "_scroll_lr",                  "noop",                 "noop"          ], 
-                [   "double_click",                "noop",                 "noop"          ], 
-                [   "_wait_for_motion",            "noop",                 "noop"          ],
-                [   "center_mouse_cursor",         "noop",                 "noop"          ],
-                [   "center_mouse_cursor",         "noop",                 "noop"          ]
-            ],
-            [
-                [   "noop"  ],
-                [   "up"    ],
-                [   "down"  ],
-                [   "left"  ],
-                [   "right" ],
-                [   "noop"  ],
-                [   "noop"  ],
-                [   "enter" ],
-                [   "esc"   ],
-                [   "meta"  ],
-                [   "noop"  ],
-                [   "noop"  ],
-                [   "noop"  ]
-            ]
-        ],
+The Device's Name (Discoverable on Bluetooth)
 
-        "turbo_rate" : [1, 0.2, 0.9],
-
-        "gesture_window" : 1.2,
-        "gesture_length" : 76,
-        "min_gesture_threshold" : 200,
-        "confidence_threshold" : 0.70
-    }
-
-## Mouse Config Settings
-
-Under "Mouse" there are several control parameters.
-
-"idle_thresh"   : Speed (degrees/sec) below which Cato considers user motion "idle"
-"min_run_cycles": Minimum Number of Cycles For Mouse Pointer Operation (at 104 Hz)
-"idle_duration" : Number of Cycles of Consecutive Idle State before transitioning to gesture detection
-"scale"         : Absolute, high-level multiplier on mouse cursor speed.
-"slow_thresh"   : Speed Floor (degrees / second) for dynamic mouse scaling
-"fast_thresh"   : Speed Ceiling (degrees / second) for dynamic mouse scaling
-"slow_scale"    : Multiplier Floor - Reduce Cursor Speed @slow head movement
-"fast_scale"    : Multiplier Ceiling - Increase Cursor speed when head movement is fast
-
-Dynamic Mouse Scaling:
-
-Cursor speed (before your computer's settings) is calculated as 
-
-PixelsToMove = (Your Speed) * (Scale) * (Dynamic Scale)
-
-Scale is set in config, dynamic scale is CONTROLLED in config but depends on your speed as:
-
-    Dynamic Scale = 
-        slow_scale if yourSpeed <= slow_thresh
-        linear interpolation slow->fast depending on current speed.
-        fast_scale if yourSpeed >= fast_thresh
-
-## Screen Size
-
-In order to effectively center the cursor and scale movement for high-res screens, Cato uses your screen resolution as input in config
-
-## Battery
-
-DEV ONLY DO NOT TOUCH (adc values corresponding to 1% and 99% charge on our batteries)
+Note: Mac has a 15 character limit
 
 ## Operation Mode
     Operation Modes:
-        0:  Mouse + Gesture
-        1:  Remote Mode (TV)
-        2:  Forever Pointer (only pointer)
-        3:  Forever Clicker (only clicker - tap detect)
-    
-While other numbers are supported, they are currently used as experimental dev tools only
+        "gesture_mouse" : "alternate mouse movement / gesture action"
+        "tv_remote"     : "gesture actions on a loop"
+        "pointer"       : "mouse pointer only"
+        "clicker"       : "tap to send configurable click actions" 
+        "practice"      : "perform gestures, see prediction results"
 
-## Configuring Commands
+## Sleep
+    Timeout:
+        Seconds of idle required before device requires tap-to-wake
+    Threshold:
+        Motion level to be considered 'idle'
 
-The large matrix "st_matrix" defines the linking between the Names of programmed Cato behaviors and the index of various gestures.
+## Screen Size
+    Height:
+        Monitor Vertical Pixels
+    Width:
+        Monitor Horizontal Pixels
 
-With our current (27 June 2023) gesture model, the rows are bound as follows:
+## Mouse
 
-| Row Number    | Gesture       |
-| -----------   | -----------   |
-| 0             | None/Misread  |
-| 1             | Nod Up        |
-| 2             | Nod Down      |
-| 3             | Nod Right     |
-| 4             | Nod Left      |
-| 5             | Roll Right    |
-| 6             | Roll Left     |
-| 7             | "Yes"         |
-| 8             | "No"          |
-| 9             | Circle CW     |
-| 10            | Circle CCW    |
+    idle_thresh
+		Speed (degrees/sec) below which Cato considers user motion "idle"
+    min_run_cycles
+		Minimum Number of Cycles For Mouse Pointer Operation (at 104 Hz)
+    idle_duration
+		Number of Cycles of Consecutive Idle State before transitioning to gesture detection
+    dwell_duration
+        Number of consecutive cycles for mouse to observe idle behavior performing dwell action in dwell_click
+    dwell_repeat
+        If true, extended idle will trigger multiple clicks
+    scale_x
+        Flat multiplier for all mouse movements left / right             
+    scale_y
+        Flat multiplier for all mouse movements up / d
+                
+    dynamic_mouse
+        input
+            slow
+                Rotation speed (deg/sec) where cursor acceleration hits minimum
+            fast
+                Rotation speed (deg/sec) where cursor acceleration hits maximum
+        output
+            slow
+                Cursor output multiplier (minimum)
+            fast
+                Cursor output multiplier (maximum)
 
-Only the first column of st_matrix is currently available to users.
+    shake_size
+        When detecting gestures, amount to move the mouse for indicator shake
+    num_shake
+        Number of times to draw the indicator on screen
 
-The second entry in st_matrix is an entirely different set of gesture mappings which is used in remote mode.
+## TV_Remote
+    await_actions
+        True/False : Enforce termination of previous routine before accepting new gesture input
 
-## Remote Mode Turbo Entry
+## Clicker
+    max_click_spacing
+        amount of time (seconds) to wait for another tap before dispatching tap-type action
+    tap_ths
+        Level of impact needed to trigger a click
+    quiet
+        amount of non-impact time (~.04 seconds per) required for impulse to register as click
+    shock
+        maximum permissible duration of impulse to be recognized as a tap
 
-In remote mode, we have designed a feature for scrolling through lists by repeatedly pressing an arrow key.
+## Gesture
+    timeout
+        maximum wait time in gesture detect window before exiting with "none"
+    gc_timeout
+        courtesy delay time when performing gesture collection routine
 
-When a directional command is input, Cato enters a loop, inputting the command repeatedly until the user shakes their head to cancel.
+## Orientation
 
-The configuration of this is in the format [Initial Delay, Minimum Input Separation, Fraction to Change Input separation by per input]
+**EDIT THIS IN GITHUB AFTER PUSH!**
 
-## Gesture Parameters
+<img src="https://user-images.githubusercontent.com/104035223/233493201-28fabd00-5a06-4259-a8ce-075591895e9b.png" width = "40%" height = "40%">
 
-Gesture Window = Time in seconds that Cato will observe to find a gesture
+    front
+        axis defining forwards on device
+    bottom
+        axis defining downwards on device
+    left
+        axis defining (user's) left on device
 
-Gesture Length = Number of IMU samples in a single gesture
+## Calibration
 
-Min Gesture Threshold = Minimum Speed (Deg/Sec) required to have motion recognized as a gesture
+    auto_threshold
+        maximum allowed movement (as a scale percentage of mouse_idle) to trigger auto_calibrate
+    auto_samples
+        number of consecutive idle samples required to trigger an auto_calibrate
+        (also number of samples - same window)
 
-Confidence Threshold = Minimum Confidence Level for Machine Learning Model to output bluetooth command of interpreted gesture
+## Confidence Threshold
+    confidence_threshold
+        threshold of gesture confidence probability [0, 1), for Cato to accept gesture and execute command
+
+## Bindings
+
+This structure links gestures to output actions - there's a lot here please visit 
+
+https://github.com/aulitech/Cato/wiki/BindingList
