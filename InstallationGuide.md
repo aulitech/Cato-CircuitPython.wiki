@@ -58,7 +58,7 @@ In this step, we ensure your Cato is in the correct mode before continuing
     Press the reset button 2x
     Your board will restart and should show up as "Xiao Sense"
 
-    [PIC OF RESET BUTTON AND INDICATOR LIGHTS FOR REFERENCE]
+    ![image](https://github.com/aulitech/Cato/assets/104035223/0107d2bd-d566-4cda-81cb-3bb6426820cb)
 
 2. Move the provided Firmware file: (\<FileName\>.UF2) onto Xiao Sense
 
