@@ -56,6 +56,7 @@ In this step, we ensure your Cato is in the correct mode before continuing
 1. Put your Cato into bootloader mode
 
     Press the reset button 2x
+
     Your board will restart and should show up as "Xiao Sense"
 
     ![image](https://github.com/aulitech/Cato/assets/104035223/0107d2bd-d566-4cda-81cb-3bb6426820cb)
