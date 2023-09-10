@@ -5,7 +5,13 @@ Welcome to the Auli Tech wiki for Cato: A hands-free, universal gesture-based re
 Please checkout out our [Demo Video!](https://youtu.be/KIwF2On9xGM)
 
 Or [visit our website](www.auli.tech)
+
 ## Our Device
+
+<img src="https://github.com/aulitech/Cato/assets/104035223/8a19a8f0-8b1d-4a3b-b663-123953b0c87a)" width = 50% height = 50%>  
+
+Pictured above is CoFounder of Aulitech Spero in his Lab. Background is 3d model of Cato prototype
+
 
 <img src="https://github.com/aulitech/Cato/assets/104035223/c8a29108-67f5-4bed-b101-cad5c15d6ea0" width = "30%" height = "30%">
 
