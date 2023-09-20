@@ -12,6 +12,8 @@ Please connect your Cato to the computer with a USB-C Cable capable of Data Tran
 
 2. Unzip the release folder there
 
+This gives access to our full source code, but you only need the subfolder "release"
+
 There are 2 "Nodes" in the release folder, which will be used in different steps:
 
 Firmware: a UF2 file
