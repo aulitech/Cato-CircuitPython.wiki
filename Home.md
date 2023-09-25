@@ -17,3 +17,5 @@ Pictured above is CoFounder of Aulitech Spero in his Lab. Background is 3d model
 
 <img src="https://github.com/aulitech/Cato/assets/104035223/46df0b20-4960-404d-9fd2-4a0969f66996" width = "30%" height = "30%">
 
+Pictured above is the Sept 13th prototype design on a pair of glasses
+
