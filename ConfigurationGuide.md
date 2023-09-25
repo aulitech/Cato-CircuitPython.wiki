@@ -70,7 +70,7 @@ Note: Mac has a 15 character limit
     scale_x
         Flat multiplier for all mouse movements left / right             
     scale_y
-        Flat multiplier for all mouse movements up / d
+        Flat multiplier for all mouse movements up / down
                 
     dynamic_mouse
         input
