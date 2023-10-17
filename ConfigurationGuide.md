@@ -111,9 +111,8 @@ Note: Mac has a 15 character limit
 
 ## Orientation
 
-**EDIT THIS IN GITHUB AFTER PUSH!**
+![CatoOrientation](https://github.com/aulitech/Cato/assets/104035223/987ae73f-543e-4d03-93da-8ab11b5fe03f)
 
-<img src="https://user-images.githubusercontent.com/104035223/233493201-28fabd00-5a06-4259-a8ce-075591895e9b.png" width = "40%" height = "40%">
 
     front
         axis defining forwards on device
