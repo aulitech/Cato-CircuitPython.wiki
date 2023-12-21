@@ -32,7 +32,7 @@ Or [visit our website](www.auli.tech)
 
 <img src="https://github.com/aulitech/Cato/assets/104035223/8a19a8f0-8b1d-4a3b-b663-123953b0c87a)" width = 50% height = 50%>  
 
-Pictured above is CoFounder of Aulitech Spero in his Lab. Background is 3d model of Cato prototype
+In the photo above, Aulitech Co-Founder and Co-Inventor Spero is using Cato in his lab. The background is a 3D model of the Cato prototype.
 
 
 <img src="https://github.com/aulitech/Cato/assets/104035223/c8a29108-67f5-4bed-b101-cad5c15d6ea0" width = "30%" height = "30%">
