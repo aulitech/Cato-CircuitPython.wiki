@@ -24,7 +24,15 @@ Thank you for choosing Cato. Together, let's redefine accessibility and empower 
 
 ## Media
 
-Please view our [Demo Video!](https://youtu.be/KIwF2On9xGM) Visit our [website!](www.auli.tech)
+Please view our [Demo Video!](https://youtu.be/KIwF2On9xGM) 
+<p>
+<iframe width="560" height="315" src="http://www.youtube.com/embed/QbEPPnZWJOw" frameborder="0" allowfullscreen></iframe>
+</p>
+
+
+
+
+Visit our [website!](www.auli.tech)
 
 ## Our Device
 
