@@ -1,6 +1,6 @@
 # Cato User Personas
 
-Welcome to the User Personas page! Here, we delve into diverse user profiles to better understand the needs, challenges, and goals of individuals who will use Cato. By exploring these personas, we aim to fit its capabilities to suit a wide range of users.
+We created a variety of user profiles to gain a better understanding of the requirements, difficulties, and objectives of individuals who will use Cato. By exploring these personas, we hope to make its capabilities compatible with a broad range of users.
 
 ---
 
