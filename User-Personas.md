@@ -1,4 +1,4 @@
-# Cato User Personas
+# Purpose
 
 We created diverse user profiles to gain a better understanding of the requirements, difficulties, and objectives of individuals who will use Cato. By exploring these personas, we hope to make its capabilities compatible with a broad range of users.
 
