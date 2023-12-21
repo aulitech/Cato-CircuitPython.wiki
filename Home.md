@@ -1,6 +1,6 @@
 #  Introducing Cato – Revolutionizing Accessibility Through Innovation
 ## 🌟 Greetings and Welcome to the Cato Community!
-We're thrilled to have you onboard exploring the remarkable world of Cato, AULI.TECH's pioneering gesture-based control device designed to empower individuals with disabilities. Cato isn't just a product; it's a commitment to enhancing accessibility and freedom by removing impediments to the activities of daily life.
+We're thrilled to have you exploring the remarkable world of Cato, AULI.TECH's pioneering gesture-based control device designed to empower individuals with disabilities. Cato isn't just a product; it's a commitment to enhancing accessibility and freedom by removing impediments to the activities of daily life.
 
 ## Why Cato?
 At the heart of Cato lies our core belief: technology should be inclusive and empowering. With Cato, we strive to break down barriers and open up new possibilities for interaction and communication. Whether it's navigating the digital world more easily, controlling one’s immediate environment, or communicating more effectively, Cato can enable individuals to fully participate in daily life.
