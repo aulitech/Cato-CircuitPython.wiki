@@ -1,4 +1,4 @@
-### Cato User Personas
+# Cato User Personas
 
 Welcome to the User Personas page! Here, we delve into diverse user profiles to better understand the needs, challenges, and goals of individuals who will use Cato. By exploring these personas, we aim to fit its capabilities to suit a wide range of users.
 
