@@ -18,7 +18,7 @@ Welcome to the User Personas page! Here, we delve into diverse user profiles to 
 
 ---
 
-### Persona 2: Bhavesh Patel - Spinal Cord Injury Survivor
+## Persona 2: Bhavesh Patel - Spinal Cord Injury Survivor
 
 - **Name:** Bhavesh Patel
 - **Age:** 44
