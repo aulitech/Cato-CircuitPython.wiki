@@ -39,5 +39,4 @@ In the photo above, Aulitech Co-Founder and Co-Inventor Spero is using Cato in h
 
 <img src="https://github.com/aulitech/Cato/assets/104035223/46df0b20-4960-404d-9fd2-4a0969f66996" width = "30%" height = "30%">
 
-Pictured above is the Sept 13th prototype design on a pair of glasses
-
+The prototype design for a pair of glasses on September 13th is shown here.  You will notice its size and versatility.
