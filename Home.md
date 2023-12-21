@@ -15,7 +15,7 @@ Developer Resources: Dive into a wealth of resources designed for developers kee
 (...AND LATER...) Community Stories: Be inspired by stories of how Cato is making an impact in the lives of our users. 
 
 ## Your Role in Our Journey
-As a member of the Cato community, your insights, experiences, and feedback are invaluable. ndividuals with disabilities and their support networks are essential to the design and development of all AULI.TECH technology. You’re not just using a device - you’re part of a movement towards more accessible, attainable and inclusive technology. I We encourage you to share your journey, ask questions, and provide feedback as we continue to evolve and improve Cato.
+As a member of the Cato community, your insights, experiences, and feedback are invaluable. Individuals with disabilities and their support networks are essential to the design and development of all AULI.TECH technology. You’re not just using a device - you’re part of a movement towards more accessible, attainable and inclusive technology. We encourage you to share your journey, ask questions, and provide feedback as we continue to evolve and improve Cato.
 
 ## Stay Connected
 We're constantly working on enhancing Cato, and we’d love for you to be a part of this exciting journey. Stay updated with the latest developments, share your experiences, and connect with fellow users.
