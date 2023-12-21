@@ -26,7 +26,7 @@ Thank you for choosing Cato. Together, let's redefine accessibility and empower 
 
 Please view our [Demo Video!](https://youtu.be/KIwF2On9xGM) 
 <p>
-<iframe width="560" height="315" src="http://www.youtube.com/embed/QbEPPnZWJOw" frameborder="0" allowfullscreen></iframe>
+<iframe width="560" height="315" src="https://www.youtube.com/embed/KIwF2On9xGM?si=fV4jXkkVjC0BK-6J" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
 </p>
 
 
