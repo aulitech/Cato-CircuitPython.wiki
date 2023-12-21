@@ -10,9 +10,9 @@ Insightful Guides: From installation to advanced usage, our comprehensive guides
 
 Interactive Media: Explore how Cato works through engaging videos and images that bring its features to life.
 
-Community Stories: Be inspired by stories of how Cato is making an impact in the lives of our users.
-
 Developer Resources: Dive into a wealth of resources designed for developers keen on exploring and extending Cato's capabilities.
+
+(...AND LATER...) Community Stories: Be inspired by stories of how Cato is making an impact in the lives of our users. 
 
 ## Your Role in Our Journey
 As a member of the Cato community, your insights, experiences, and feedback are invaluable. You’re not just using a device - you’re part of a movement towards more accessible and inclusive technology. We encourage you to share your journey, ask questions, and provide feedback as we continue to evolve and improve Cato.
