@@ -7,8 +7,11 @@ At the heart of Cato lies our core belief: technology should be inclusive and em
 
 ## What You'll Find Here
 Insightful Guides: From installation to advanced usage, our comprehensive guides are tailored to ensure a seamless experience with Cato.
+
 Interactive Media: Explore how Cato works through engaging videos and images that bring its features to life.
+
 Community Stories: Be inspired by stories of how Cato is making an impact in the lives of our users.
+
 Developer Resources: Dive into a wealth of resources designed for developers keen on exploring and extending Cato's capabilities.
 
 ## Your Role in Our Journey
