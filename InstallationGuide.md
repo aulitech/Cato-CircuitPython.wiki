@@ -14,7 +14,7 @@ Please connect your Cato to the computer with a USB-C Cable capable of Data Tran
 
 This gives access to our full source code, but you only need the subfolder "release"
 
-There are 2 "Nodes" in the release folder, which will be used in different steps:
+There are 2 "Nodes" (i.e. subfolders) in the release folder, which will be used in different steps:
 
 Firmware: a UF2 file
     DescriptiveName.UF2
@@ -34,7 +34,7 @@ In this step, we ensure your Cato is in the correct mode before continuing
 
 2. If you are not updating firmware, or have a minor patch that is software only, skip to STEP 3
 
-3. Depending on what your computer sees when you mount Cato, we will have modify the instructions
+3. Look for the list of attached devices in the for your computer (e.g. in "Disk Utility" on a Mac). Based on what you see, select the case below that applies and follow the instructions. 
 
 * Case 1: Completely Blank Cato (Internal Documentation Only)  
     * When first plugged in, may not show as a connected USB Drive  
@@ -57,17 +57,17 @@ In this step, we ensure your Cato is in the correct mode before continuing
 
 1. Put your Cato into bootloader mode
 
-    Press the reset button 2x
+    - Press the reset button 2x
 
-    Your board will restart and should show up as "Xiao Sense"
+    - Your board will restart and should show up as "Xiao Sense"
 
     ![image](https://github.com/aulitech/Cato/assets/104035223/0107d2bd-d566-4cda-81cb-3bb6426820cb)
 
 2. Move the provided Firmware file: (\<FileName\>.UF2) onto Xiao Sense
 
-    Cato will restart
+    - Cato will restart
 
-    It will reconnect named as either CircuitPy or AULI_CATO depending on Release Version (older versions: CircuitPy, newer versions, Auli_Cato)
+   -  It will reconnect named as either CircuitPy or AULI_CATO depending on Release Version (older versions: CircuitPy, newer versions, Auli_Cato)
 
 3. The board is now running CircuitPython, and is ready for Cato software upload
 
