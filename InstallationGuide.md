@@ -34,7 +34,7 @@ In this step, we ensure your Cato is in the correct mode before continuing
 
 2. If you are not updating firmware, or have a minor patch that is software only, skip to STEP 3
 
-3. Look for the list of attached devices in the for your computer (e.g. in "Disk Utility" on a Mac). Based on what you see, select the case below that applies and follow the instructions. 
+3. Look for the list of attached devices in file manager for your computer, or in the disk utility. Based on what you see, select the case below that applies and follow the instructions. 
 
 * Case 1: Completely Blank Cato (Internal Documentation Only)  
     * When first plugged in, may not show as a connected USB Drive  
