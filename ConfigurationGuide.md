@@ -8,7 +8,7 @@ Coming Soon!
 
 To configure cato manually (interim / dev solution)
 
-1. Attah Cato to Computer by USB-C Cable (Should attach as Mass Storage Device)
+1. Attach Cato to Computer by USB-C Cable (Should attach as Mass Storage Device)
 
 2. Open file "Config.json"
 
