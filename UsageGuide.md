@@ -29,7 +29,7 @@ In Alpha Development: an integrated Gesture+Tap mode for the forever-clicker.
 
 In this mode, we designed a gesture based bluetooth control scheme optimized for smart TVs
 
-Input a Gesture and wait. 
+To use for gestures, use one of the configured gestures and wait for the result.
 
 For the directional inputs, we know that multiple button presses is inconvenient, so we set up a repeated input system. Simply nod right (or another direction) and wait, and Cato will repeatedly press that button at a gradually accelerating rate until you shake your head to cancel the input and stop.
 
