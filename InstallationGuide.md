@@ -73,9 +73,9 @@ In this step, we ensure your Cato is in the correct mode before continuing
 
 ## Step 3: Cato Software
 
-1. Copy All the Files from Drag_And_Drop
+1. Copy All the Files from Drag_And_Drop, include the lib folder
 
-2. Paste all files from Drag_And_Drop into AULI_CATO, just like putting files on a USB drive
+2. Paste all files from Drag_And_Drop into AULI_CATO, just like putting files on a USB drive. When prompted, select "Replace" as the action.
 
 * Note: do not edit or unpack the /lib/ directory under Drag_And_Drop: library file structure is important for operation
 
