@@ -122,7 +122,7 @@ The Accessibility Keyboard is an on-screen keyboard that simplifies input by all
 
 ##### Customizing the Accessibility Keyboard:
 
-Customizing the Accessibility Keyboard can significantly enhance your typing experience by allowing you to create shortcuts and simplify your workflow.
+Use the Panel Editor to customize the accessibility keyboard. Customizing the Accessibility Keyboard can significantly enhance your typing experience by allowing you to create shortcuts and simplify your workflow.
 
 - **Customization:**
   - **Adding Custom Buttons:** You can add custom buttons for frequently used actions, like typing out your full name or email address with a single click. This saves time and reduces repetitive typing.
