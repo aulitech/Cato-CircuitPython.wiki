@@ -86,7 +86,7 @@ Hot Corners allow you to quickly perform actions by moving the cursor to the cor
 - **Hot Corners Setup on Mac:**
   - To set up hot corners:
     - On your Mac, choose Apple menu > System Settings.
-    - Click Accessibility > Hot Corners.
+    - Click Desktop & Dock > Hot Corners. 
     - For each corner you want to use, click the pop-up menu, then choose an option, such as Notification Center, Launchpad, or Lock Screen.
     - To use a modifier key with the hot corner, press and hold the Command, Shift, Option, or Control key, or a combination of these keys, while viewing the pop-up menus.
     - Click Done.
