@@ -1,7 +1,7 @@
 
 ## Introduction
 
-Welcome to the Cato onboarding guide. This guide is designed to assist users with disabilities and their support team and caregivers in setting up and using the Cato device effectively. Follow each section carefully to ensure a smooth setup and optimal performance. This guide assumes you are setting up Cato for the first time and will use it daily.
+Welcome to the Cato onboarding guide. This guide is designed to assist users with disabilities and their support team and caregivers in setting up and using the Cato device effectively. Follow each section carefully to ensure a smooth setup and optimal performance. This guide assumes you are setting up Cato for the first time.
 
 ## Overview
 
