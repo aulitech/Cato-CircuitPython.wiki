@@ -98,7 +98,7 @@ Hot Corners allow you to quickly perform actions by moving the cursor to the cor
    
 
 - **Hot Corners Setup on iPad:**
-  - Go to Settings > Accessibility > Touch > AssistiveTouch > Hot Corners.
+  - Go to Settings > Accessibility > Touch > AssistiveTouch > Hot Corners. "Hot Corners" is near the bottom of the menu.
   - Set up hot corners to quickly access certain functions, such as:
     - Upper Left: Hide/Show Home Panel
     - Upper Right: Left Click
