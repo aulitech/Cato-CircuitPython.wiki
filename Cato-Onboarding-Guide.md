@@ -47,7 +47,7 @@ Pairing Cato with Bluetooth devices allows you to use it wirelessly, providing m
 - **Disconnect USB:** Safely disconnect Cato from the USB connection.
 - **Enable Bluetooth Pairing:** Turn on Bluetooth on your primary device (iPad, computer, etc.). Pair it with Cato by selecting the Cato device name from the Bluetooth list.
 
-### Step 5: Configuring AssistiveTouch on iPad (If Using an iPad)
+### Step 5: Configuring AssistiveTouch on iPad
 
 AssistiveTouch is an accessibility feature that helps users perform touch-based actions using a simple menu, making it easier to interact with your iPad without needing to touch the screen directly.
 
