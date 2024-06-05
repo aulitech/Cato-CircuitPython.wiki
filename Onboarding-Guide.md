@@ -131,15 +131,15 @@ Now that you've set up your Cato device, exploring its capabilities is essential
 
 #### Tweak Your Controls:
 
-- **Dive into Cato's settings and play around to find the perfect setup. Adjust each swipe or nod until it feels just right, speeding up all your interactions and making them smoother.**
+- Dive into Cato's settings and play around to find the perfect setup. Adjust each swipe or nod until it feels just right, speeding up all your interactions and making them smoother.
 
 #### Get Good at the Basics:
 
-- **Start using Cato for everyday things like checking emails or browsing the web. The more you use it, the more intuitive it will become—pretty soon, it’ll feel totally natural.**
+- Start using Cato for everyday things like checking emails or browsing the web. The more you use it, the more intuitive it will become—pretty soon, it’ll feel totally natural.
 
 #### Hang Out on Social Media:
 
-- **Use Cato to effortlessly hop onto your favorite social networks. Simple gestures can help you scroll through your feed and stay connected with friends, making socializing both easy and fun. **
+- Use Cato to effortlessly hop onto your favorite social networks. Simple gestures can help you scroll through your feed and stay connected with friends, making socializing both easy and fun. 
 
 These activities are designed to make Cato a seamless part of your daily life. By customizing the settings and getting plenty of practice, you'll master your new tech in no time, making everyday tasks easier and your social life more accessible.
 
