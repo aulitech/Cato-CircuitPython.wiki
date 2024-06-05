@@ -111,8 +111,6 @@ Hot Corners allow you to quickly perform actions by moving the cursor to the cor
 
 Accessibility settings are essential for customizing your device to match your needs, especially when using Cato. These settings can help you control your device more easily and effectively.
 
-#### Pointer Control
-
 ##### Accessibility Keyboard:
 
 The Accessibility Keyboard is an on-screen keyboard that simplifies input by allowing you to type without a physical keyboard. This feature is particularly useful for entering repetitive information like your name, address, or email.
