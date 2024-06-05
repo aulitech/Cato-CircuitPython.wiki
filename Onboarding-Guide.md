@@ -7,11 +7,11 @@ Welcome to the Cato onboarding guide. This guide is designed to assist users wit
 
 ### AULI.TECH's Mission:
 
-AULI.TECH is dedicated to making technology accessible and affordable for everyone, regardless of their ability. The company designs assistive technology devices aimed at empowering individuals with disabilities to live independently and fully participate in society.
+AULI.TECH is on a mission to eliminate challenges in daily living for people with disabilities. We design assistive technology devices that empower individuals with disabilities to live independently and fully participate in society.
 
 ### About Cato:
 
-Cato is a gesture-based control device that helps individuals with disabilities control electronic devices. It is customizable and easy to use, designed to meet the specific needs of each user. Cato can emulate a mouse, keyboard, or joystick and connect to phones, tablets, computers, and TVs via Bluetooth.
+Cato is a gesture-based control device that helps individuals with disabilities control electronic devices. It is customizable and easy to use, designed to meet each user's specific needs. Cato can emulate a mouse, keyboard, or joystick and connect to phones, tablets, computers, and TVs via Bluetooth.
 
 ## Step-by-Step Setup Guide
 
