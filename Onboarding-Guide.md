@@ -33,7 +33,7 @@ Cato is a gesture-based control device that helps individuals with disabilities 
 Using Cato as a pointer allows you to control your device's cursor with head movements, making navigation and interaction more accessible for users with limited hand mobility.
 
 - **Set Operation Mode:** Initially, Cato is shipped in Pointer mode. This mode moves the cursor on your device screen.
-  - **Get comfortable using Cato as a Pointer before exploring other modes.**
+  - **_**Get comfortable using Cato as a Pointer before exploring other modes**_.**
 - **Adjust Movement Scale Factors:** Set the initial vertical and horizontal movement scale factors to match your mobility. Higher numbers yield faster navigation, while lower numbers provide more control.
 - **Tune Dynamic Mouse Settings:** Configure dynamic mouse settings to adjust cursor speed based on head movement.
   - **Slow Movement Parameter:** Optimal at 0.5.
