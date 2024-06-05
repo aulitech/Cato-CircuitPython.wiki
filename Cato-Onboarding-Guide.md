@@ -84,17 +84,18 @@ Using gestures with Cato allows for hands-free control of your devices, enhancin
 Hot Corners allow you to quickly perform actions by moving the cursor to the corners of your screen, enhancing efficiency and accessibility.
 
 - **Hot Corners Setup on Mac:**
-  - Quickly access certain functions with hot corners:
-    - Upper Left: Hide/Show Home Panel
-    - Upper Right: Left Click
-    - Lower Left: Hide/Show Home Panel
-    - Lower Right: Drag and Drop
   - To set up hot corners:
     - On your Mac, choose Apple menu > System Settings.
     - Click Desktop & Screen Saver > Hot Corners.
     - For each corner you want to use, click the pop-up menu, then choose an option, such as Notification Center, Launchpad, or Lock Screen.
     - To use a modifier key with the hot corner, press and hold the Command, Shift, Option, or Control key, or a combination of these keys, while viewing the pop-up menus.
     - Click Done.
+  - Here are suggested settings for hot corners:
+    - Upper Left: Hide/Show Home Panel
+    - Upper Right: Left Click
+    - Lower Left: Hide/Show Home Panel
+    - Lower Right: Drag and Dro
+   
 
 - **Hot Corners Setup on iPad:**
   - Go to Settings > Accessibility > Touch > AssistiveTouch > Hot Corners.
