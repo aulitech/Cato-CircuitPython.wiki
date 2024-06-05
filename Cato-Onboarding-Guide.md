@@ -94,7 +94,7 @@ Hot Corners allow you to quickly perform actions by moving the cursor to the cor
     - Upper Left: Hide/Show Home Panel
     - Upper Right: Left Click
     - Lower Left: Hide/Show Home Panel
-    - Lower Right: Drag and Dro
+    - Lower Right: Drag and Drop
    
 
 - **Hot Corners Setup on iPad:**
