@@ -143,14 +143,16 @@ Now that you've set up your Cato device, exploring its capabilities is essential
 
 These activities are designed to make Cato a seamless part of your daily life. By customizing the settings and getting plenty of practice, you'll master your new tech in no time, making everyday tasks easier and your social life more accessible.
 
-##### Accessibility Keyboard:
+## Advanced Topics
+
+### Accessibility Keyboard:
 
 The Accessibility Keyboard is an on-screen keyboard that simplifies input by allowing you to type without a physical keyboard. This feature is particularly useful for entering repetitive information like your name, address, or email.
 
 - **How to Enable:**
   - Go to System Preferences > Accessibility > Keyboard > Accessibility Keyboard, and turn it on.
 
-##### Customizing the Accessibility Keyboard:
+#### Customizing the Accessibility Keyboard:
 
 Use the Panel Editor to customize the accessibility keyboard. Customizing the Accessibility Keyboard can significantly enhance your typing experience by allowing you to create shortcuts and simplify your workflow.
 
@@ -160,7 +162,7 @@ Use the Panel Editor to customize the accessibility keyboard. Customizing the Ac
   - **Mini Keyboard:** If you prefer not to have a full keyboard on your screen, you can use a mini keyboard for basic controls like escape, undo, answer, copy, paste, and dictation. This allows for efficient navigation and application use without taking up too much screen space.
   - **How to Use Mini Keyboard:** Configure the mini keyboard in the Accessibility Keyboard settings to include the essential functions you need.
 
-##### Dwell Control:
+#### Dwell Control:
 
 Dwell Control enables pointer control without the need to click. This is beneficial for users who have difficulty clicking a mouse or using a trackpad.
 
