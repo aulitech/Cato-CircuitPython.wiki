@@ -107,12 +107,12 @@ Hot Corners allow you to quickly perform actions by moving the cursor to the cor
 
 ### Step 8: Taking a Test Drive with Cato
 
-Now that you've set up your Cato device, exploring its capabilities is essential, especially for users with motor and speech impairments. This step involves familiarizing yourself with Cato's adaptive features, ensuring you can use it comfortably and efficiently while living life independently. Here are some tasks to help you explore the full range of functionalities:
+Now that you've set up your Cato device, it is a good time to explore its capabilities. This step involves familiarizing yourself with Cato's adaptive features, ensuring you can use it comfortably and efficiently while living life independently. Here are some tasks to help you explore the full range of functionalities:
 
 #### On a Mac:
 
 - **Adaptive Navigation:**
-  - Set up Cato to respond to the natural range of your head or eye movements when navigating the Mac's interface. Experiment with opening applications, switching between them and closing them to find the most comfortable settings.
+  - Set up Cato to respond to the natural range of your movements when navigating the Mac's interface. Experiment with opening applications, switching between them and closing them to find the most comfortable settings.
 - **Document Editing with Assistive Tools:**
   - Open a text editor and utilize the Apple accessibility keyboard or a similar application. Practice editing text by positioning the cursor and selecting keys using the interface tailored to your movement capabilities.
 - **Accessible Web Browsing:**
