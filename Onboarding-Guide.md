@@ -28,6 +28,8 @@ Cato is a gesture-based control device that helps individuals with disabilities 
 - **Name your device.** This name will appear in your Bluetooth connections list.
 - **Set Orientation:** Set the orientation for how you will wear Cato (e.g., attached to glasses, hat brim, headband).
 
+![Screenshot of the Cato Configuration webpage for registering a new device. The page instructs users to connect the device to their computer via cable. On the left sidebar, there are options for 'Devices' and 'Updates' with a highlighted number 1 next to 'Devices.' In the main content area, there is a section titled 'Name your Cato,' with a text box pre-filled with 'Cato_for_iPad.' A number 2 points to the text box, and number 3 points to the 'Save' button at the bottom right of the section. ](https://drive.google.com/file/d/1K17yJVRasprRHWGdUJyCyWAve-0jLfzW/view?usp=drive_link)
+
 ### Step 3: Setting Up Cato as a Pointer
 
 Using Cato as a pointer allows you to control your device's cursor with head movements, making navigation and interaction more accessible for users with limited hand mobility.
