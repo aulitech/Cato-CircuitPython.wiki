@@ -21,7 +21,7 @@ Cato is a gesture-based control device that helps individuals with disabilities 
 - **Gather Required Devices:** Ensure you have your primary device (computer, tablet, or phone) ready. You will need a computer for initial setup.
 - **Access the MyCato Web App:** Ensure you have the latest version of the Chrome browser (min version 122.0). Access the MyCato web app at [mycato.auli.tech](http://mycato.auli.tech).
 
-![Screenshot of the Google Chrome settings page under the 'About Chrome' section. The screen shows that Chrome is up to date with version 115.0.0.442 (Official Build) (arm64). The text 'Chrome is up to date' is highlighted with a red rectangle. Various menu options are listed on the left sidebar, including 'Autofill and passwords,' 'Privacy and security,' 'Performance,' 'Appearance,' 'Search engine,' 'Default browser,' 'On startup,' 'Languages,' 'Downloads,' 'Accessibility,' 'System,' 'Reset settings,' and 'Extensions.' The bottom left corner highlights 'About Chrome.' The background of the settings page is dark, indicating a dark mode theme.](https://drive.google.com/file/d/1eE5_EN29noztYQEhNeCH7hmLl5lz0QNj/view?usp=drive_link)
+![Screenshot of the Google Chrome settings page under the 'About Chrome' section. The screen shows that Chrome is up to date with version 115.0.0.442 (Official Build) (arm64). The text 'Chrome is up to date' is highlighted with a red rectangle. Various menu options are listed on the left sidebar, including 'Autofill and passwords,' 'Privacy and security,' 'Performance,' 'Appearance,' 'Search engine,' 'Default browser,' 'On startup,' 'Languages,' 'Downloads,' 'Accessibility,' 'System,' 'Reset settings,' and 'Extensions.' The bottom left corner highlights 'About Chrome.' The background of the settings page is dark, indicating a dark mode theme.](https://photos.app.goo.gl/nY4euBcBf9GaKZaz8)
 
 ### Step 2: Connecting and Registering Your Cato
 
@@ -30,7 +30,7 @@ Cato is a gesture-based control device that helps individuals with disabilities 
 - **Name your device.** This name will appear in your Bluetooth connections list.
 - **Set Orientation:** Set the orientation for how you will wear Cato (e.g., attached to glasses, hat brim, headband).
 
-![Screenshot of the Cato Configuration webpage for registering a new device. The page instructs users to connect the device to their computer via cable. On the left sidebar, there are options for 'Devices' and 'Updates' with a highlighted number 1 next to 'Devices.' In the main content area, there is a section titled 'Name your Cato,' with a text box pre-filled with 'Cato_for_iPad.' A number 2 points to the text box, and number 3 points to the 'Save' button at the bottom right of the section. ](https://drive.google.com/file/d/1K17yJVRasprRHWGdUJyCyWAve-0jLfzW/view?usp=drive_link)
+![Screenshot of the Cato Configuration webpage for registering a new device. The page instructs users to connect the device to their computer via cable. On the left sidebar, there are options for 'Devices' and 'Updates' with a highlighted number 1 next to 'Devices.' In the main content area, there is a section titled 'Name your Cato,' with a text box pre-filled with 'Cato_for_iPad.' A number 2 points to the text box, and number 3 points to the 'Save' button at the bottom right of the section. ](https://photos.app.goo.gl/DZurTAsCmjdx73z4A)
 
 ### Step 3: Setting Up Cato as a Pointer
 
